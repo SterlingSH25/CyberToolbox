@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberToolbox: URL & Base64 Encoder</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #f4f4f4;
+      
+      background-image: url('home.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('home.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      filter: blur(8px);
+      z-index: -1;
+    }
+
+    .container {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      width: 80%;
+      max-width: 600px;
+      z-index: 1;
+    }
+
+    h1, h3 {
+        color: #00ff99;
+        text-align: center;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.7);
+    }
+
+    textarea {
+      width: 100%;
+      height: 100px;
+      margin-bottom: 1rem;
+      padding: 0.8rem;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 8px;
+      resize: vertical;
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      font-size: 1rem;
+      box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2);
+    }
+    textarea::placeholder {
+        color: #aaaaaa;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      width: 100%;
+      margin-bottom: 1rem;
+    }
+    button {
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      background-color: #00ff99;
+      color: #111;
+      cursor: pointer;
+      margin-top: 0.5rem;
+      flex-grow: 1;
+      margin: 0.5rem;
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+    button:hover {
+      background-color: #00cc88;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+    footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 1.5rem 0;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff; /* Allgemeiner Text des Footers ist weiß */
+    font-size: 0.9rem;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+footer p {
+    color: #00ff99; /* Speziell für den Paragraphen, um die gleiche Farbe wie die Überschriften zu haben */
+    margin: 0;
+}
+
+footer a {
+    color: #00d9ff; /* Linkfarbe ist hellblau */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #00cc88;
+}
+
+.footer-links {
+    margin-top: 0.5rem;
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>CyberToolbox:<br>URL & Base64 Encoder</h1>
+    <h3>Eingabe:</h3>
+    <textarea id="input-text" placeholder="Geben Sie hier Text ein..."></textarea>
+    <div class="buttons">
+      <button id="encode-btn">URL Kodieren</button>
+      <button id="decode-btn">URL Dekodieren</button>
+      <button id="base64-encode-btn">Base64 Kodieren</button>
+      <button id="base64-decode-btn">Base64 Dekodieren</button>
+    </div>
+    <h3>Ausgabe:</h3>
+    <textarea id="output-text" placeholder="Ausgabe..." readonly></textarea>
+  </div>
+  <script src="script.js"></script>
+  <footer>
+    <p>&copy; 2025 SterlingSH25. Alle Rechte vorbehalten.</p>
+    <div class="footer-links">
+        <a href="https://github.com/SterlingSH25/url-tool" target="_blank">GitHub</a> | 
+        <a href="mailto:shaima2407@gmail.com">Kontakt</a>
+    </div>
+</footer>
+</body>
+</html>
